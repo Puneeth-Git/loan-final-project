@@ -1,0 +1,48 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+         https://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.fintech.loan</groupId>
+    <artifactId>loan-enterprise-ear</artifactId>
+    <version>1.0.0</version>
+    <packaging>ear</packaging>
+
+    <name>Loan Enterprise EAR</name>
+
+    <dependencies>
+
+        <!-- Loan Origination Service WAR -->
+        <dependency>
+            <groupId>com.fintech.loan</groupId>
+            <artifactId>loan-organization-system</artifactId>
+            <version>1.0.0</version>
+            <type>war</type>
+        </dependency>
+
+        <!-- Loan Consumer Service WAR -->
+        <dependency>
+            <groupId>com.fintech.loan</groupId>
+            <artifactId>loan-consumer-service</artifactId>
+            <version>1.0.0</version>
+            <type>war</type>
+        </dependency>
+
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-ear-plugin</artifactId>
+                <version>3.3.0</version>
+                <configuration>
+                    <defaultLibBundleDir>lib</defaultLibBundleDir>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>

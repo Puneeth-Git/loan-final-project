@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<application xmlns="http://xmlns.jcp.org/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/application_7.xsd" version="7">
+  <display-name>loan-enterprise-ear</display-name>
+  <module>
+    <web>
+      <web-uri>com.fintech.loan-loan-organization-system-1.0.0.war</web-uri>
+      <context-root>/loan-organization-system</context-root>
+    </web>
+  </module>
+  <module>
+    <web>
+      <web-uri>com.fintech.loan-loan-consumer-service-1.0.0.war</web-uri>
+      <context-root>/loan-consumer-service</context-root>
+    </web>
+  </module>
+  <library-directory>lib</library-directory>
+</application>
